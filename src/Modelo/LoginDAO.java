@@ -2,7 +2,7 @@ package Modelo;
     import java.sql.PreparedStatement;
     import Util.ConexionBD;
     import java.sql.Connection;
-    import java.sql.ResultSet;
+    import java.sql.ResultSet; 
 
 public class LoginDAO {
     ConexionBD mysql = new ConexionBD();
