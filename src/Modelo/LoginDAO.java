@@ -6,7 +6,7 @@ package Modelo;
 
 public class LoginDAO {
     ConexionBD mysql = new ConexionBD();
-    Connection con = mysql.conectar();
+    Connection con = mysql.conectar();   
         
     public Usuarios login(String usuario, String password) {
         Usuarios u = null;
